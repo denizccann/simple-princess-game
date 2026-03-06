@@ -1,0 +1,14 @@
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\bin\Debug\net9.0\OYUNYAPTIM.exe
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\bin\Debug\net9.0\OYUNYAPTIM.deps.json
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\bin\Debug\net9.0\OYUNYAPTIM.runtimeconfig.json
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\bin\Debug\net9.0\OYUNYAPTIM.dll
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\bin\Debug\net9.0\OYUNYAPTIM.pdb
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.AssemblyInfoInputs.cache
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.AssemblyInfo.cs
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.csproj.CoreCompileInputs.cache
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.dll
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\refint\OYUNYAPTIM.dll
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.pdb
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\OYUNYAPTIM.genruntimeconfig.cache
+C:\Users\deniz\OneDrive\Desktop\OYUNYAPTIM\OYUNYAPTIM\obj\Debug\net9.0\ref\OYUNYAPTIM.dll
